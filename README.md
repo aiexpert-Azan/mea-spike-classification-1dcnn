@@ -4,7 +4,7 @@ A reproducible pipeline that turns a raw multi-electrode recording from mouse re
 
 > **Background:** A *microelectrode array (MEA)* records the electrical activity of neurons through many tiny electrodes. Each neuron fires brief (~1 ms) voltage pulses called *spikes*. *Spike sorting* means assigning each detected spike to the neuron that produced it.
 
-**Kaggle notebook:** <ADD YOUR KAGGLE LINK>
+**Kaggle notebook:** (https://www.kaggle.com/code/azanxh/notebook4fe9efc2ff?scriptVersionId=381151118)
 
 ## Data
 
