@@ -46,13 +46,13 @@ The 1D-CNN matches the classical baseline; it does not outperform it. For this s
 
 | Spike-triggered average | Detection on real signal |
 |---|---|
-| ![sta](results/01_spike_triggered_average.png) | ![det](results/02_real_signal_and_detection.png) |
+| ![sta](results/01_spike_triggered_average.png) | ![det](02_real_signal_and_detection.png) |
 
 | Waveforms by class | Training curves |
 |---|---|
-| ![wave](results/03_waveforms_by_class.png) | ![curves](results/04_training_curves.png) |
+| ![wave](results/03_waveforms_by_class.png) | ![curves](04_training_curves.png) |
 
-![cm](results/05_confusion_matrix.png)
+![cm](05_confusion_matrix.png)
 
 ## Run it
 
